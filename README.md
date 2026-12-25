@@ -10,7 +10,7 @@
 -->
 
 **Roblox account manager & multi-instance launcher for Windows** — Thai UI built in
-(ภาษาไทยเป็นค่าเริ่มต้น
+(ภาษาไทยเป็นค่าเริ่มต้น)
 
 Run many Roblox accounts at once from one place: add accounts with a built-in
 browser login, launch them into games or private servers, line the windows up in a
