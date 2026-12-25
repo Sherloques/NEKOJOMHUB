@@ -1,119 +1,294 @@
-<p align="center">
-  <img src="logo.png" width="340" alt="NEKOJOMHUB logo">
-</p>
+NEKOJOMHUB – โปรแกรมจัดการบัญชี Roblox และเปิดเกมหลายหน้าต่างบน Windows
+Roblox account manager & multi-instance launcher for Windows
 
-# NEKOJOMHUB
+คำอ่าน: โรบล็อกซ์ แอคเคานต์ แมนเนเจอร์ แอนด์ มัลติ-อินสแตนซ์ ลอนเชอร์ ฟอร์ วินโดวส์
 
-![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)
-<!-- After the first push, add your build badge, e.g.:
-![Build](https://github.com/YOUR_USERNAME/NEKOJOMHUB/actions/workflows/build.yml/badge.svg)
--->
+ความหมาย: โปรแกรมจัดการบัญชี Roblox และโปรแกรมเปิด Roblox หลายหน้าต่างพร้อมกันบน Windows
 
-**Roblox account manager & multi-instance launcher for Windows** — Thai UI built in
-(ภาษาไทยเป็นค่าเริ่มต้น, คู่มือฉบับเต็มภาษาไทยอยู่ที่ [README.th.md](README.th.md)).
+โปรแกรมนี้มีหน้าตาเมนูภาษาไทยในตัว โดยตั้งค่าภาษาไทยเป็นค่าเริ่มต้น และมีคู่มือฉบับเต็มภาษาไทยอยู่ที่ไฟล์ README.th.md
+1. โปรแกรมนี้ทำอะไรได้บ้าง?
+คุณสามารถจัดการบัญชี Roblox หลายบัญชีได้จากโปรแกรมเดียว เช่น
+- เพิ่มบัญชี Roblox ได้หลายบัญชี
+- เข้าสู่ระบบผ่านเบราว์เซอร์ที่อยู่ภายในโปรแกรม
+- เปิด Roblox หลายหน้าต่างพร้อมกัน
+- เข้าเกมหรือเข้าเซิร์ฟเวอร์ส่วนตัว (Private Server)
+- จัดเรียงหน้าต่างเกมเป็นตารางอัตโนมัติ
+- ตั้งค่าให้เกมกลับเข้าเซิร์ฟเวอร์เดิมอัตโนมัติเมื่อหลุด
+- ตั้งค่าป้องกันการถูกเตะออกจากเกมเพราะไม่ขยับ (Anti-AFK)
+- เข้ารหัสข้อมูลบัญชีไว้ในคอมพิวเตอร์ของคุณ
+ข้อมูลบัญชีจะถูกเข้ารหัสและเก็บไว้ในเครื่องคอมพิวเตอร์ของคุณเอง
+2. ดาวน์โหลดโปรแกรมพร้อมใช้งาน
+Download (ready to run)
 
-Run many Roblox accounts at once from one place: add accounts with a built-in
-browser login, launch them into games or private servers, line the windows up in a
-grid, and keep them alive with auto-rejoin and anti-AFK — all while your accounts stay
-encrypted on your own PC.
+คำอ่าน: ดาวน์โหลด (เรดดี้ ทู รัน)
 
-## Download (ready to run)
+ความหมาย: ดาวน์โหลดโปรแกรมที่พร้อมใช้งานได้ทันที
 
-Get the ready-made `NEKOJOMHUB.exe` (or the full zip) from the **Releases** page of
-this repository. No installation and nothing else to install — a stock Windows 10/11
-already has the .NET Framework the app needs.
+คุณสามารถดาวน์โหลดไฟล์ NEKOJOMHUB.exe หรือไฟล์ ZIP ฉบับเต็มได้จากหน้า Releases ของ GitHub
 
-> If Windows shows "Windows protected your PC": right-click the ZIP → Properties →
-> tick **Unblock** → OK, then extract.
+ลิงก์ดาวน์โหลด:
+ดาวน์โหลด NEKOJOMHUB จาก GitHub Releasesข้อดี:
+- ไม่จำเป็นต้องติดตั้งโปรแกรมเพิ่มเติม
+- ไม่ต้องติดตั้ง .NET SDK
+- Windows 10 และ Windows 11 มี .NET Framework ที่โปรแกรมต้องการอยู่แล้ว
+หาก Windows แจ้งเตือน Windows protected your PC
 
-## Build from source
+คำอ่าน: วินโดวส์ โพรเท็กเต็ด ยัวร์ พีซี
 
-Windows 10/11 (the repo includes the compiler scripts — no .NET SDK needed):
+ความหมาย: Windows ป้องกันคอมพิวเตอร์ของคุณ
 
-1. Clone or download this repository.
-2. Double-click **`START HERE - Build and Run.bat`** (or `Build.bat` to compile only).
-   This uses the C# compiler that ships with Windows (`csc.exe`) and produces
-   `NEKOJOMHUB.exe` in a few seconds.
-3. Run `NEKOJOMHUB.exe`.
+วิธีแก้ไข:
+1. คลิกขวาที่ไฟล์ ZIP
+2. เลือก Properties (พรอพเพอร์ตีส์) หมายถึงคุณสมบัติ
+3. ทำเครื่องหมายถูกที่ Unblock (อันบล็อก) หมายถึงปลดบล็อก
+4. กด OK (โอเค)
+5. แตกไฟล์ ZIP แล้วเปิดโปรแกรมได้เลย
+3. วิธีสร้างโปรแกรมจาก Source Code
+Build from source
 
-GitHub Actions also builds the exe on every push (see the **Actions** tab) — that
-build is reproducible from source.
+คำอ่าน: บิลด์ ฟรอม ซอร์ส
 
-## Features
+ความหมาย: สร้างโปรแกรมจากชุดคำสั่งต้นฉบับ
 
-- **Accounts** — browser login (Edge/Chrome), `username:password` bulk add, paste or
-  import cookies, groups, aliases, notes, per-account game/Job ID/FPS cap, live
-  online / in-game / expired status, login check at startup.
-- **Multi-instance launch** — several Roblox windows at once, one-click launch
-  (no Place ID needed to just open the app logged in), private servers, specific
-  servers (Job ID), follow-a-player, per-account games, launch delay,
-  server browser with player counts / ping / FPS.
-- **Window layout** — automatic grids or fixed sizes, tiny windows below Roblox's
-  own minimum, gap/scale/margin, pin windows, borderless mode, global hotkeys,
-  live preview (Ctrl+Alt+F9/F10/F11).
-- **Automation** — auto-rejoin the same game/server when a window dies, anti-AFK
-  (mouse-nudge / jump / zoom), duplicate launches of the same account, macro
-  recorder with playback options and hotkeys.
-- **Performance** — FPS cap, graphics presets and Fast Flags (official allowlist
-  only), texture quality, CPU priority, in-game volume, RAM cleaner with optional
-  auto-clean, live CPU/RAM monitor per window.
-- **Presets** — save and restore a whole setup (accounts, games, window positions,
-  settings); run a preset automatically at startup.
-- **Discord** — Rich Presence ("Playing NEKOJOMHUB"), optional bot commands and
-  webhook alerts/screenshots/status posts — all configured by you, all local.
-- **Privacy** — accounts (including logins) are encrypted on your machine (Windows
-  DPAPI or your own AES-256 password), automatic backups, and a built-in activity
-  log. The auto-updater is disabled in this fork.
-- **Languages** — Thai by default; English and Dutch built in, more languages can
-  be added as `lang/<code>.json` files in the data folder.
-- **Red & black theme** (light theme: red & white) with the NEKOJOMHUB logo, smooth
-  animated UI, and a legacy Python/Tkinter version kept in `python/`.
+รองรับ Windows 10 และ Windows 11 โดยไม่จำเป็นต้องติดตั้ง .NET SDK
 
-## Support
+วิธีทำ:
 
-NEKOJOMHUB is free and stays free. If it saves you time:
+1. ดาวน์โหลดหรือ Clone Repository จาก GitHub
+- Clone (โคลน) = คัดลอกโปรเจกต์จาก GitHub
+- Repository (รีโพซิทอรี) = พื้นที่เก็บโปรเจกต์
+2. ดับเบิลคลิกไฟล์ START HERE - Build and Run.bat
 
-- ☕ Ko-fi (ค่ากาแฟผู้พัฒนา): <https://ko-fi.com/nekojom>
-- 🛒 Shop Discord (ร้านเติมโร — เติม Robux): <https://discord.gg/nexplaygamestore99>
+หรือใช้ Build.bat หากต้องการคอมไพล์โปรแกรมอย่างเดียว
 
-## Security & warnings
+3. โปรแกรมจะใช้ C# Compiler ที่มีอยู่ใน Windows ซึ่งเรียกว่า csc.exe
 
-- **A cookie is a password.** Anyone who has it can use the account. Never share
-  cookies, never paste them into websites, and keep the app data folder
-  (`%APPDATA%\NEKOJOMHUB`) private. See [SECURITY.md](SECURITY.md).
-- Running several Roblox clients and automating input **may violate Roblox's Terms
-  of Use** and Roblox can change its client at any time. Use your own accounts,
-  at your own risk, and enable a verified email + 2-step verification on every
-  account.
-- This project is not affiliated with Roblox Corporation, Roblox Account Manager,
-  or OpenMultiBoxing.
+4. รอสักครู่ โปรแกรมจะสร้างไฟล์ NEKOJOMHUB.exe ให้โดยอัตโนมัติ
 
-## Credits & license
+5. เปิดไฟล์ NEKOJOMHUB.exe เพื่อใช้งาน
 
-NEKOJOMHUB is a rebranded fork of
-[Roblox-MultiHub](https://github.com/Roblox-MultiHub/Roblox-MultiHub) (v1.4.8):
-the C# source in `src/` is the upstream author's work, released under the
-**GNU General Public License v3.0** — the full license text is in
-[LICENSE](LICENSE) and the upstream changelog/credits are preserved in
-[CHANGELOG.md](CHANGELOG.md). Changes in this fork: NEKOJOMHUB branding and logo,
-red & black theme, Thai-first UI, shop Discord & Ko-fi links, smoother/double-buffered
-UI, and the usability defaults described in the changelog. Under the GPL you may
-use, study, share and modify this program — if you redistribute it, keep the license
-and this credit.
+นอกจากนี้ GitHub Actions ยังสามารถสร้างไฟล์ EXE ให้โดยอัตโนมัติทุกครั้งที่มีการอัปโหลดโค้ดใหม่
+4. ความสามารถทั้งหมดของโปรแกรม (Features)
+คำอ่าน: ฟีเจอร์ส
+4.1 ระบบจัดการบัญชี (Accounts)
+- Browser Login (เบราว์เซอร์ ล็อกอิน) = เข้าสู่ระบบผ่านเบราว์เซอร์ Edge หรือ Chrome
+- Bulk Add (บัลก์ แอด) = เพิ่มบัญชีจำนวนมากพร้อมกัน
+- Username:Password = เพิ่มบัญชีด้วยชื่อผู้ใช้และรหัสผ่าน
+- Import Cookies (อิมพอร์ต คุกกี้) = นำเข้าคุกกี้บัญชี
+- Groups (กรุ๊ปส์) = แบ่งกลุ่มบัญชี
+- Aliases (เอเลียส) = ตั้งชื่อเล่นให้บัญชี
+- Notes (โน้ตส์) = จดบันทึกข้อมูลบัญชี
+- Game ID = ตั้งค่าเกมให้แต่ละบัญชี
+- Job ID = กำหนดเซิร์ฟเวอร์ที่ต้องการเข้า
+- FPS Cap (เอฟพีเอส แคป) = จำกัดจำนวนเฟรมต่อวินาที
+- Online Status (ออนไลน์ สเตตัส) = ตรวจสอบสถานะออนไลน์
+- In-game Status (อินเกม สเตตัส) = ตรวจสอบว่ากำลังอยู่ในเกมหรือไม่
+- Expired Status (เอ็กซ์ไพร์ สเตตัส) = ตรวจสอบบัญชีที่หมดอายุหรือใช้งานไม่ได้
+- Login Check (ล็อกอิน เช็ก) = ตรวจสอบสถานะการเข้าสู่ระบบเมื่อเปิดโปรแกรม
+4.2 ระบบเปิด Roblox หลายหน้าต่าง (Multi-instance Launch)
+คำอ่าน: มัลติ-อินสแตนซ์ ลอนช์
 
-## Repository layout
+ความหมาย: เปิดโปรแกรม Roblox หลายหน้าต่างพร้อมกัน
+- เปิด Roblox หลายบัญชีพร้อมกัน
+- เปิดเกมด้วยการคลิกเพียงครั้งเดียว
+- เปิด Roblox โดยไม่จำเป็นต้องกรอก Place ID หากต้องการเปิดแอปพร้อมบัญชีที่เข้าสู่ระบบแล้ว
+- Private Servers (ไพรเวต เซิร์ฟเวอร์) = เข้าเซิร์ฟเวอร์ส่วนตัว
+- Specific Servers (สเปซิฟิก เซิร์ฟเวอร์) = เข้าเซิร์ฟเวอร์ที่ระบุ
+- Job ID = เลือกเซิร์ฟเวอร์เฉพาะ
+- Follow a Player (ฟอลโลว์ อะ เพลเยอร์) = ติดตามผู้เล่นเพื่อเข้าเซิร์ฟเวอร์เดียวกัน
+- Per-account Games (เพอร์-แอคเคานต์ เกมส์) = กำหนดเกมแยกตามบัญชี
+- Launch Delay (ลอนช์ ดีเลย์) = ตั้งเวลาหน่วงก่อนเปิดบัญชีถัดไป
+- Server Browser (เซิร์ฟเวอร์ เบราว์เซอร์) = ค้นหาเซิร์ฟเวอร์
+- Player Counts (เพลเยอร์ เคานต์ส) = จำนวนผู้เล่นในเซิร์ฟเวอร์
+- Ping (ปิง) = ค่าความหน่วงของอินเทอร์เน็ต
+- FPS (เอฟพีเอส) = จำนวนภาพต่อวินาที
+4.3 ระบบจัดเรียงหน้าต่างเกม (Window Layout)
+คำอ่าน: วินโดว์ เลย์เอาต์
 
-```
+ความหมาย: การจัดตำแหน่งหน้าต่างโปรแกรม
+- Automatic Grid (ออโตเมติก กริด) = จัดเรียงหน้าต่างเป็นตารางอัตโนมัติ
+- Fixed Sizes (ฟิกซ์ ไซซ์) = กำหนดขนาดหน้าต่างแบบตายตัว
+- Tiny Windows (ไทนี วินโดวส์) = ย่อหน้าต่างให้มีขนาดเล็กมาก
+- Gap (แก๊ป) = ระยะห่างระหว่างหน้าต่าง
+- Scale (สเกล) = ปรับขนาด
+- Margin (มาร์จิน) = ระยะขอบ
+- Pin Windows (พิน วินโดวส์) = ปักหมุดหน้าต่างให้อยู่ด้านหน้า
+- Borderless Mode (บอร์เดอร์เลส โหมด) = โหมดหน้าต่างไร้ขอบ
+- Global Hotkeys (โกลบอล ฮอตคีย์) = ปุ่มลัดที่ใช้ได้ทั่วทั้งระบบ
+- Live Preview (ไลฟ์ พรีวิว) = ดูตัวอย่างแบบเรียลไทม์
+ปุ่มลัดที่รองรับ:
+- Ctrl + Alt + F9
+- Ctrl + Alt + F10
+- Ctrl + Alt + F11
+4.4 ระบบอัตโนมัติ (Automation)
+คำอ่าน: ออโตเมชัน
+
+ความหมาย: ระบบทำงานอัตโนมัติ
+- Auto-rejoin (ออโต้ รีจอยน์) = เข้าเกมใหม่อัตโนมัติเมื่อหน้าต่างเกมหลุด
+- Same Game/Server = กลับเข้าเกมหรือเซิร์ฟเวอร์เดิม
+- Anti-AFK (แอนตี เอเอฟเค) = ป้องกันการอยู่นิ่งนานเกินไป
+- Mouse-nudge (เมาส์ นัดจ์) = ขยับเมาส์เล็กน้อย
+- Jump (จัมป์) = กระโดดอัตโนมัติ
+- Zoom (ซูม) = ปรับการซูมอัตโนมัติ
+- Duplicate Launches (ดูพลิเคต ลอนช์เชส) = เปิดบัญชีเดิมซ้ำ
+- Macro Recorder (แมโคร รีคอร์เดอร์) = บันทึกการทำงานหรือการกดปุ่ม
+- Playback Options (เพลย์แบ็ก ออปชันส์) = ตั้งค่าการเล่นคำสั่งที่บันทึกไว้
+- Hotkeys (ฮอตคีย์) = ปุ่มลัดสำหรับสั่งงาน
+4.5 ระบบเพิ่มประสิทธิภาพ (Performance)
+คำอ่าน: เพอร์ฟอร์แมนซ์
+
+ความหมาย: ประสิทธิภาพการทำงาน
+- FPS Cap = จำกัด FPS เพื่อช่วยควบคุมการใช้ทรัพยากร
+- Graphics Presets (กราฟิกส์ พรีเซ็ตส์) = ตั้งค่ากราฟิกสำเร็จรูป
+- Fast Flags (ฟาสต์ แฟล็กส์) = การตั้งค่าพิเศษของ Roblox
+- Official Allowlist (ออฟฟิเชียล อะลาวลิสต์) = รายการการตั้งค่าที่อนุญาตอย่างเป็นทางการ
+- Texture Quality (เท็กซ์เจอร์ ควอลิตี้) = คุณภาพพื้นผิวของภาพ
+- CPU Priority (ซีพียู ไพรออริตี้) = กำหนดลำดับความสำคัญของ CPU
+- In-game Volume (อินเกม วอลุ่ม) = ปรับระดับเสียงภายในเกม
+- RAM Cleaner (แรม คลีนเนอร์) = ระบบทำความสะอาดหน่วยความจำ RAM
+- Auto-clean (ออโต้ คลีน) = ทำความสะอาด RAM อัตโนมัติ
+- Live CPU/RAM Monitor (ไลฟ์ ซีพียู แรม มอนิเตอร์) = ตรวจสอบการใช้ CPU และ RAM แบบเรียลไทม์
+4.6 ระบบ Presets (พรีเซ็ตส์)
+ความหมาย: การบันทึกชุดการตั้งค่าไว้ใช้งานซ้ำ
+- Save Setup (เซฟ เซ็ตอัป) = บันทึกการตั้งค่าทั้งหมด
+- Restore Setup (รีสโตร์ เซ็ตอัป) = เรียกคืนการตั้งค่าที่บันทึกไว้
+- Accounts = บัญชีต่าง ๆ
+- Games = เกมที่เลือก
+- Window Positions = ตำแหน่งหน้าต่าง
+- Settings = การตั้งค่า
+- Startup (สตาร์ตอัป) = เริ่มต้นทำงานเมื่อเปิดโปรแกรม
+สามารถบันทึกการตั้งค่าทั้งหมดไว้เป็นชุดเดียว แล้วเรียกใช้งานภายหลังได้
+4.7 ระบบ Discord
+- Rich Presence (ริช เพรเซนซ์) = แสดงสถานะกิจกรรมบน Discord
+- Playing NEKOJOMHUB = กำลังใช้งาน NEKOJOMHUB
+- Bot Commands (บอต คอมมานด์ส) = คำสั่งควบคุมผ่านบอต
+- Webhook Alerts (เว็บฮุก อะเลิร์ตส์) = แจ้งเตือนผ่าน Webhook
+- Screenshots (สกรีนช็อตส์) = ภาพหน้าจอ
+- Status Posts (สเตตัส โพสต์ส์) = โพสต์สถานะ
+ระบบเหล่านี้เป็นตัวเลือกเสริม ผู้ใช้สามารถตั้งค่าเองได้ และทำงานผ่านการตั้งค่าของผู้ใช้
+4.8 ระบบความปลอดภัยและความเป็นส่วนตัว (Privacy)
+คำอ่าน: ไพรเวซี
+- Encryption (เอนคริปชัน) = การเข้ารหัสข้อมูล
+- Windows DPAPI = ระบบเข้ารหัสข้อมูลของ Windows
+- AES-256 = มาตรฐานการเข้ารหัสข้อมูล
+- Password (พาสเวิร์ด) = รหัสผ่าน
+- Automatic Backups (ออโตเมติก แบ็กอัปส์) = สำรองข้อมูลอัตโนมัติ
+- Activity Log (แอ็กทิวิตี้ ล็อก) = บันทึกประวัติการใช้งาน
+- Auto-updater (ออโต้ อัปเดตเตอร์) = ระบบอัปเดตอัตโนมัติ
+หมายเหตุ: โปรแกรมเวอร์ชันนี้ปิดระบบอัปเดตอัตโนมัติไว้แล้ว
+4.9 ระบบภาษา (Languages)
+- Thai (ไทย) = ภาษาไทย
+- English (อิงลิช) = ภาษาอังกฤษ
+- Dutch (ดัตช์) = ภาษาดัตช์
+- JSON (เจสัน) = รูปแบบไฟล์สำหรับเก็บข้อมูล
+ค่าเริ่มต้นของโปรแกรมคือภาษาไทย สามารถเพิ่มภาษาอื่น ๆ ได้ด้วยไฟล์ lang/รหัสภาษา.json ภายในโฟลเดอร์ข้อมูล
+4.10 ธีมและหน้าตาโปรแกรม
+- Red & Black Theme (เรด แอนด์ แบล็ก ธีม) = ธีมสีแดงและดำ
+- Light Theme (ไลต์ ธีม) = ธีมสว่าง
+- Red & White (เรด แอนด์ ไวต์) = ธีมสีแดงและขาว
+- NEKOJOMHUB Logo (เนโกะจอมฮับ โลโก้) = โลโก้ของโปรแกรม
+- Smooth Animated UI (สมูท แอนิเมเต็ด ยูไอ) = หน้าตาโปรแกรมที่มีภาพเคลื่อนไหวลื่นไหล
+- Double-buffered UI (ดับเบิล บัฟเฟอร์ด ยูไอ) = ระบบช่วยลดการกระพริบของหน้าจอ
+นอกจากนี้ยังมีโปรแกรมเวอร์ชันเก่าที่เขียนด้วย Python และ Tkinter เก็บไว้ในโฟลเดอร์ python/
+5. การสนับสนุนผู้พัฒนา (Support)
+คำอ่าน: ซัพพอร์ต
+
+โปรแกรม NEKOJOMHUB เป็นโปรแกรมฟรี และจะยังคงให้ใช้ฟรีต่อไป
+
+หากโปรแกรมช่วยประหยัดเวลาในการใช้งาน คุณสามารถสนับสนุนผู้พัฒนาได้
+- Ko-fi (โคไฟ) = เว็บไซต์สนับสนุนผู้พัฒนา
+  - สนับสนุนผู้พัฒนาผ่าน Ko-fi
+- Shop Discord (ช็อป ดิสคอร์ด) = ร้านค้า Discord สำหรับเติม Robux
+  - NEXPLAY GAMESTORE
+6. ความปลอดภัยและคำเตือน (Security & Warnings)
+คำอ่าน: ซีเคียวริตี้ แอนด์ วอร์นิงส์
+
+ข้อควรระวังเกี่ยวกับ Cookies
+
+Cookie (คุกกี้) สามารถใช้เข้าสู่บัญชีได้ จึงเปรียบเสมือนรหัสผ่าน
+
+ใครก็ตามที่มี Cookie ของคุณอาจสามารถเข้าถึงบัญชีได้
+
+ข้อควรปฏิบัติ:
+- ห้ามเปิดเผย Cookie ให้ผู้อื่น
+- ห้ามนำ Cookie ไปวางในเว็บไซต์ที่ไม่น่าเชื่อถือ
+- เก็บโฟลเดอร์ข้อมูลโปรแกรมให้ปลอดภัย
+ตำแหน่งเก็บข้อมูล:
+
+%APPDATA%\NEKOJOMHUB
+
+ข้อควรระวังเกี่ยวกับ Roblox
+
+การเปิด Roblox หลายหน้าต่างพร้อมกัน และการใช้ระบบควบคุมอัตโนมัติ อาจขัดต่อข้อกำหนดการใช้งานของ Roblox
+
+Roblox อาจเปลี่ยนแปลงระบบภายในเกมได้ทุกเมื่อ
+
+คำแนะนำ:
+- ใช้เฉพาะบัญชีของตัวเอง
+- ยอมรับความเสี่ยงในการใช้งาน
+- ยืนยันอีเมลของทุกบัญชี
+- เปิดใช้งานการยืนยันตัวตนสองขั้นตอน (2-Step Verification)
+2-Step Verification (ทูสเต็ป เวอริฟิเคชัน)
+
+หมายถึง การยืนยันตัวตนสองขั้นตอน เพื่อเพิ่มความปลอดภัยให้บัญชี
+
+โปรแกรมนี้ไม่มีความเกี่ยวข้องหรือได้รับการรับรองจาก Roblox Corporation, Roblox Account Manager หรือ OpenMultiBoxing
+เผยแพร่ภายใต้ลิขสิทธิ์:
+
+GNU General Public License Version 3.0 (GNU GPL v3.0)
+
+คำอ่าน: จีเอ็นยู เจเนอรัล พับลิก ไลเซนส์ เวอร์ชัน 3.0
+
+ความหมาย: ใบอนุญาตซอฟต์แวร์เสรีที่อนุญาตให้ผู้ใช้นำโปรแกรมไปใช้ ศึกษา แบ่งปัน และดัดแปลงได้ตามเงื่อนไขของ GPL
+
+ไฟล์ลิขสิทธิ์:
+- LICENSE = เอกสารลิขสิทธิ์
+- CHANGELOG.md = ประวัติการเปลี่ยนแปลงของโปรแกรม
+สิ่งที่ผู้พัฒนา NEKOJOMHUB ปรับปรุงเพิ่มเติม:
+1. เปลี่ยนชื่อและแบรนด์เป็น NEKOJOMHUB
+2. เปลี่ยนโลโก้ใหม่
+3. เปลี่ยนธีมเป็นสีแดงและดำ
+4. ตั้งค่าภาษาไทยเป็นภาษาเริ่มต้น
+5. เพิ่มลิงก์ร้านค้า Discord และ Ko-fi
+6. ปรับหน้าตาโปรแกรมให้ลื่นไหลขึ้น
+7. ลดปัญหาหน้าจอกระพริบ
+8. ปรับค่าพื้นฐานให้ใช้งานง่ายขึ้น
+ตามเงื่อนไข GPL คุณสามารถนำโปรแกรมไปใช้งาน ศึกษา แจกจ่าย และแก้ไขได้ แต่หากนำไปเผยแพร่ต่อ ต้องเก็บรักษาข้อกำหนดลิขสิทธิ์และเครดิตต้นฉบับไว้ด้วย
+8. โครงสร้างไฟล์ของโปรแกรม (Repository Layout)
+คำอ่าน: รีโพซิทอรี เลย์เอาต์
+
+ความหมาย: โครงสร้างโฟลเดอร์และไฟล์ภายในโปรเจกต์
 NEKOJOMHUB/
-├── src/                 # C# WinForms source (the app)
-├── python/              # legacy Python/Tkinter version, kept alongside
-├── installer/           # per-user installer (install.ps1) + Inno Setup script
-├── site/                # small project web page (site/index.html)
-├── .github/workflows/   # CI build (Windows runner, reproducible exe)
-├── Build.bat            # compile NEKOJOMHUB.exe with csc from Windows itself
-├── logo.png / app.ico   # branding (embeds into the exe at build time)
-└── LICENSE              # GNU GPL-3.0 (upstream, verbatim)
-```
+│
+├── src/
+│   └── โค้ดโปรแกรม C# WinForms
+│
+├── python/
+│   └── โปรแกรมเวอร์ชันเก่า Python/Tkinter
+│
+├── installer/
+│   └── ไฟล์ติดตั้งโปรแกรม
+│
+├── site/
+│   └── เว็บไซต์ของโปรเจกต์
+│
+├── .github/workflows/
+│   └── ระบบสร้างโปรแกรมอัตโนมัติ
+│
+├── Build.bat
+│   └── คำสั่งสร้างไฟล์ NEKOJOMHUB.exe
+│
+├── logo.png
+│   └── ไฟล์โลโก้
+│
+├── app.ico
+│   └── ไอคอนโปรแกรม
+│
+└── LICENSE
+    └── เอกสารลิขสิทธิ์ GNU GPL-3.0
 
-Built binaries are **not** committed to this repository — download them from
-Releases, or build your own with `Build.bat`.
+
+หมายเหตุ: ไฟล์โปรแกรมที่คอมไพล์เสร็จแล้วจะไม่ได้ถูกเก็บไว้ใน Repository นี้โดยตรง
+
+คุณต้องดาวน์โหลดจากหน้า Releases หรือสร้างไฟล์ด้วย Build.bat ด้วยตัวเอง
+สรุป: NEKOJOMHUB คือโปรแกรมจัดการบัญชี Roblox หลายบัญชีและเปิด Roblox หลายหน้าต่างพร้อมกัน มีระบบจัดเรียงหน้าต่าง ระบบเข้าเกมอัตโนมัติ ระบบ Anti-AFK ระบบจัดการ RAM และระบบเข้ารหัสข้อมูลบัญชี โดยออกแบบมาให้ใช้งานบน Windows 10/11 และมีภาษาไทยเป็นค่าเริ่มต้นครับ
