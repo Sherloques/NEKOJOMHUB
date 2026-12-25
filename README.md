@@ -88,18 +88,7 @@ NEKOJOMHUB is free and stays free. If it saves you time:
 - This project is not affiliated with Roblox Corporation, Roblox Account Manager,
   or OpenMultiBoxing.
 
-## Credits & license
 
-NEKOJOMHUB is a rebranded fork of
-[Roblox-MultiHub](https://github.com/Roblox-MultiHub/Roblox-MultiHub) (v1.4.8):
-the C# source in `src/` is the upstream author's work, released under the
-**GNU General Public License v3.0** — the full license text is in
-[LICENSE](LICENSE) and the upstream changelog/credits are preserved in
-[CHANGELOG.md](CHANGELOG.md). Changes in this fork: NEKOJOMHUB branding and logo,
-red & black theme, Thai-first UI, shop Discord & Ko-fi links, smoother/double-buffered
-UI, and the usability defaults described in the changelog. Under the GPL you may
-use, study, share and modify this program — if you redistribute it, keep the license
-and this credit.
 
 ## Repository layout
 
